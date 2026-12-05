@@ -7,6 +7,12 @@ import Products from "./Components/Products/Products"
 import Steps from "./Components/Steps/Steps"
 import WorkFlow from "./Components/WorkFlow/WorkFlow"
 
+const getProducts = async () => {
+  const res = await fetch("/public/products.json")
+  return res.json()
+}
+  const productPromise = getProducts()
+
 function App() {
 
   return (
@@ -14,7 +20,7 @@ function App() {
       <NavBar></NavBar>
       <Banner></Banner>
       <Achievements></Achievements>
-      <Products></Products>
+      <Products productPromise={productPromise}></Products>
       <Steps></Steps>
       <Pricing></Pricing>
       <WorkFlow></WorkFlow>

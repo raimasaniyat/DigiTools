@@ -1,0 +1,112 @@
+
+[
+  {
+    "id": 1,
+    "name": "Free Plan",
+    "description": "Get started with essential tools to create a professional resume.",
+    "price": 0,
+    "period": "one-time",
+    "tag": "Free Forever",
+    "tagType": "new",
+    "features": [
+      "3 resume templates",
+      "Basic resume editor",
+      "Standard PDF export",
+      "Basic customization",
+      "Watermarked downloads"
+    ],
+    "icon": "../src/assets/writing.png"
+  },
+  {
+    "id": 2,
+    "name": "Starter",
+    "description": "Everything you need to build a clean and professional resume.",
+    "price": 4.99,
+    "period": "one-time",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "10+ professional templates",
+      "Unlimited resume editing",
+      "ATS-friendly formatting",
+      "PDF export",
+      "Basic customization"
+    ],
+    "icon": "../src/assets/design-tool.png"
+  },
+  {
+    "id": 3,
+    "name": "Professional",
+    "description": "Create outstanding resumes with advanced customization and career tools.",
+    "price": 9.99,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "50+ premium templates",
+      "Unlimited resumes",
+      "ATS optimization",
+      "AI-powered content suggestions",
+      "Unlimited PDF downloads",
+      "Custom color and font options"
+    ],
+    "icon": "../src/assets/camera.png"
+  },
+  {
+    "id": 4,
+    "name": "Career Plus",
+    "description": "Take your job applications to the next level with advanced career-building tools.",
+    "price": 19.99,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "100+ premium templates",
+      "AI resume builder",
+      "ATS score checker",
+      "AI cover letter generator",
+      "Unlimited resume versions",
+      "Multiple export formats",
+      "Priority support"
+    ],
+    "icon": "../src/assets/operation.png"
+  },
+  {
+    "id": 5,
+    "name": "Ultimate",
+    "description": "Unlock the complete toolkit for professional resumes and job applications.",
+    "price": 49.99,
+    "period": "yearly",
+    "tag": "Best Value",
+    "tagType": "best-seller",
+    "features": [
+      "Everything in Career Plus",
+      "200+ premium templates",
+      "Advanced AI writing assistant",
+      "Unlimited cover letters",
+      "LinkedIn profile optimization",
+      "Job application tracker",
+      "Premium support"
+    ],
+    "icon": "../src/assets/portfolio.png"
+  },
+  {
+    "id": 6,
+    "name": "Lifetime Access",
+    "description": "Pay once and enjoy permanent access to all premium resume-building features.",
+    "price": 99.99,
+    "period": "one-time",
+    "tag": "Limited Offer",
+    "tagType": "popular",
+    "features": [
+      "Lifetime access to premium features",
+      "All premium templates",
+      "Unlimited resume creation",
+      "Unlimited AI suggestions",
+      "ATS optimization",
+      "Unlimited PDF exports",
+      "All future feature updates"
+    ],
+    "icon": "../src/assets/social-media.png"
+  }
+]
