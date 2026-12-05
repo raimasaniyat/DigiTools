@@ -3,6 +3,7 @@ import Banner from "./Components/Banner/Banner"
 import Footer from "./Components/Footer/Footer"
 import NavBar from "./Components/Nav/NavBar"
 import Pricing from "./Components/Pricing/Pricing"
+import Products from "./Components/Products/Products"
 import Steps from "./Components/Steps/Steps"
 import WorkFlow from "./Components/WorkFlow/WorkFlow"
 
@@ -13,7 +14,7 @@ function App() {
       <NavBar></NavBar>
       <Banner></Banner>
       <Achievements></Achievements>
-
+      <Products></Products>
       <Steps></Steps>
       <Pricing></Pricing>
       <WorkFlow></WorkFlow>
