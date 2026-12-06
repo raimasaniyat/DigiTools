@@ -1,7 +1,7 @@
 import { use } from "react";
 import ProductCard from "../ProductCard/ProductCard";
 
-const Products = ({productPromise}) => {
+const Products = ({productPromise, carts, setCarts}) => {
     const products = use(productPromise)
 
     return (
@@ -15,7 +15,7 @@ const Products = ({productPromise}) => {
                     
                     <div className="section-container grid grid-cols-3 gap-10 max-w-7xl mx-auto px-6">
                         {products.map(product => 
-                        <ProductCard product={product}></ProductCard>
+                        <ProductCard key={product.id} product={product} carts={carts} setCarts={setCarts}></ProductCard>
                     )}
                     </div>
                 
