@@ -10,7 +10,7 @@ import Cart from "./Components/Cart/Cart"
 import { useState } from "react"
 
 const getProducts = async () => {
-  const res = await fetch("/public/products.json")
+  const res = await fetch("/products.json")
   return res.json()
 }
   const productPromise = getProducts()
